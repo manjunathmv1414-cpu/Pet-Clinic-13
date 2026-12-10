@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Veterinary Hospital",
+  "description": "Modern veterinary hospital and compassionate animal healthcare centre offering surgery, diagnostics, preventive wellness, and 24/7 emergency triage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
